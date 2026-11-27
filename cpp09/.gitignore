@@ -1,0 +1,24 @@
+# 기본적으로 전부 무시
+*
+
+# 디렉토리는 탐색 가능하게 (하위 제출 파일을 예외 처리하기 위함)
+!*/
+
+# 제출 파일만 추적
+!.gitignore
+
+!ex00/Makefile
+!ex00/main.cpp
+!ex00/BitcoinExchange.cpp
+!ex00/BitcoinExchange.hpp
+!ex00/data.csv
+
+!ex01/Makefile
+!ex01/main.cpp
+!ex01/RPN.cpp
+!ex01/RPN.hpp
+
+!ex02/Makefile
+!ex02/main.cpp
+!ex02/PmergeMe.cpp
+!ex02/PmergeMe.hpp

@@ -1,0 +1,13 @@
+# Claude 로컬 작업 파일 (git 추적 제외)
+SUBJECT_KR.md
+PROGRESS.md
+en.subject.pdf
+.claude/
+
+# 컴파일 산출물
+*.o
+*.out
+*.a
+easyfind
+span
+mutantstack
